@@ -6,7 +6,7 @@
     "endpoint": "https://api.deepseek.com/chat/completions", "contextLimit": 1000000,
     "description": "DeepSeek V4.1 Flash（V4.1-Flash-1017），1M 上下文、384K 最大输出，支持图像输入；峰谷分时计价（off-peak 约 $0.15/$0.60、peak 约 $0.30/$1.20 每百万 token）。",
     "note": "新用户赠送试用额度；旧名 deepseek-chat / deepseek-reasoner 已于 2026-07-24 停用，deepseek-v4-flash / deepseek-v4-flash-vision-exp 亦已退役（请求被重定向到 V4.1-Flash 并按 Flash 计费）",
-    "tags": ["value", "free"]
+    "tags": ["value", "free"], "vision": true
   },
   {
     "id": "deepseek-v4-pro", "name": "DeepSeek V4 Pro", "provider": "deepseek", "free": false, "requiresKey": true,
@@ -24,7 +24,7 @@
     "endpoint": "https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions", "contextLimit": 1000000,
     "description": "通义千问最强档，当前指向 Qwen3.8-Max（0902 版），1M 上下文、原生多模态（文本/图像/视频输入）。",
     "note": "新用户每模型 100 万 token / 90 天免费额度",
-    "tags": ["latest", "free"]
+    "tags": ["latest", "free"], "vision": true
   },
   {
     "id": "qwen4-max", "name": "通义千问 Qwen4-Max", "provider": "qwen", "free": true, "requiresKey": true,
@@ -33,7 +33,7 @@
     "endpoint": "https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions", "contextLimit": 1000000,
     "description": "通义千问新一代旗舰（Qwen4，2.4 万亿参数 MoE），1M 上下文、原生视觉理解，思考/非思考双模式（官方 ¥10/¥30 每百万 token，缓存命中低至 ¥0.5）。",
     "note": "新用户每模型 100 万 token / 90 天免费额度（限华北 2 北京地域）；预览版 ID qwen4-max-preview 已失效，请用正式版",
-    "tags": ["latest", "free"]
+    "tags": ["latest", "free"], "vision": true
   },
   {
     "id": "qwen-plus", "name": "通义千问 Plus", "provider": "qwen", "free": true, "requiresKey": true,
@@ -60,7 +60,7 @@
     "endpoint": "https://api.moonshot.cn/v1/chat/completions", "contextLimit": 262144,
     "description": "Kimi 通用模型，256K 长上下文，支持视觉与文本输入（约 $0.95/$4 每百万 token）。K2 系列即将退役，请尽快改用 kimi-k3.1-pro。",
     "note": "需充值后使用。注意：K2 系列自 2026-10-31 起对新注册用户关闭，计划 2026-12-31 前全部退役；存量用户不受影响，但需预留迁移",
-    "tags": ["value"]
+    "tags": ["value"], "vision": true
   },
   {
     "id": "kimi-k3.1-pro", "name": "Kimi K3.1 Pro", "provider": "moonshot", "free": false, "requiresKey": true,
@@ -69,7 +69,7 @@
     "endpoint": "https://api.moonshot.cn/v1/chat/completions", "contextLimit": 1048576,
     "description": "Kimi 当前最强旗舰（3 万亿级参数），1M 上下文、原生视觉输入，思考常开（reasoning_effort low/high/max）；国际站约 $2/$10 每百万 token，国内站 ¥13/¥68。",
     "note": "需充值后使用（最低 10 元），新用户 15 元代金券可用；K2 系列退役后的推荐迁移目标",
-    "tags": ["latest"]
+    "tags": ["latest"], "vision": true
   },
   {
     "id": "kimi-k3", "name": "Kimi K3", "provider": "moonshot", "free": false, "requiresKey": true,
@@ -87,7 +87,7 @@
     "endpoint": "https://open.bigmodel.cn/api/paas/v4/chat/completions", "contextLimit": 1000000,
     "description": "智谱新一代旗舰（Loop Transformer，智能水平比肩 2-3T 级模型），1M 上下文、最大输出 128K，原生图像/视频/文件多模态输入（官方 ¥8/¥28 每百万 token，缓存命中 ¥2）。",
     "note": "思考常开（thinking.clear_thinking 默认 false）；GLM-5.3 上一代旗舰仍可用",
-    "tags": ["latest"]
+    "tags": ["latest"], "vision": true
   },
   {
     "id": "glm-5.3", "name": "智谱 GLM-5.3", "provider": "zhipu", "free": false, "requiresKey": true,
@@ -105,7 +105,7 @@
     "endpoint": "https://open.bigmodel.cn/api/paas/v4/chat/completions", "contextLimit": 1000000,
     "description": "智谱 GLM-5.3 Flash，高性价比轻量档（思考常开），原生多模态（图片/视频/文件/文本输入）（官方 ¥0.8/¥2.8 每百万 token）。",
     "note": "高速经济档",
-    "tags": ["value", "free"]
+    "tags": ["value", "free"], "vision": true
   },
   {
     "id": "sf-qwen3-8b", "name": "SiliconFlow · Qwen3-8B", "provider": "siliconflow", "free": false, "requiresKey": true,
@@ -152,7 +152,7 @@
     "note": "需在控制台创建推理接入点，再把 ep- 开头的接入点 ID 填入下方模型 ID；固定版本另有 doubao-seed-2-1-pro-260628，跟随最新可用 doubao-seed-evolving（1024K 上下文）；新用户有免费额度。",
     "modelIdHint": "火山方舟接入点 ID（ep- 开头，如 ep-2024abcd）",
     "hint": "ⓘ 在火山方舟控制台创建推理接入点后，把 ep- 开头的 ID 填到下面即可。",
-    "tags": ["latest", "value", "free"]
+    "tags": ["latest", "value", "free"], "vision": true
   },
   {
     "id": "doubao-seed-2.0-lite", "name": "豆包 Doubao Seed-2.0 Lite", "provider": "volcengine", "free": true, "requiresKey": true,
