@@ -84,7 +84,7 @@
 ### AI 助手
 - 右侧对话栏：点侧边栏 ✨ 或 Ctrl+Shift+A 唤出（启动时默认关闭）；以选区为上下文，无选区时按上下文上限取全文，支持流式输出与多轮对话
 - BYOK 模式：填入一个 API Key 即用，核心编辑器零强制联网、不依赖云端账号
-- 内置 20 个策展模型（deepseek / qwen / kimi / glm / doubao / mistral 等）；专业用户可配付费 Key 解锁更强模型
+- 内置 23 个策展模型（deepseek / qwen / kimi / glm / doubao / mistral 等）；专业用户可配付费 Key 解锁更强模型
 - 10 个内联动作：润色 / 续写 / 缩写 / 扩写 / 翻译（英、中）/ 解释 / 正式 / 口语 / 活泼语气；触发方式：选区浮层「✨ AI」按钮、右键菜单、命令面板
 - 支持视觉的模型可附加图片（deepseek-flash、qwen-max、kimi-k2.6、glm-5.3-flash、doubao-seed-2.1-pro）；仅视觉模型显示附件入口
 - 自定义系统提示词（设置 → AI 助手）：为 AI 设定默认角色与行为，对全部对话与内联动作生效

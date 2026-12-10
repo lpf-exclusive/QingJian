@@ -27,6 +27,15 @@
     "tags": ["latest", "free"]
   },
   {
+    "id": "qwen4-max", "name": "通义千问 Qwen4-Max", "provider": "qwen", "free": true, "requiresKey": true,
+    "defaultModel": "qwen4-max",
+    "signupUrl": "https://dashscope.console.aliyun.com/", "apiStyle": "openai",
+    "endpoint": "https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions", "contextLimit": 1000000,
+    "description": "通义千问新一代旗舰（Qwen4，2.4 万亿参数 MoE），1M 上下文、原生视觉理解，思考/非思考双模式（官方 ¥10/¥30 每百万 token，缓存命中低至 ¥0.5）。",
+    "note": "新用户每模型 100 万 token / 90 天免费额度（限华北 2 北京地域）；预览版 ID qwen4-max-preview 已失效，请用正式版",
+    "tags": ["latest", "free"]
+  },
+  {
     "id": "qwen-plus", "name": "通义千问 Plus", "provider": "qwen", "free": true, "requiresKey": true,
     "defaultModel": "qwen-plus",
     "signupUrl": "https://dashscope.console.aliyun.com/", "apiStyle": "openai",
@@ -45,13 +54,22 @@
     "tags": ["value", "free"]
   },
   {
-    "id": "kimi-k2.6", "name": "Kimi K2.6", "provider": "moonshot", "free": false, "requiresKey": true,
+    "id": "kimi-k2.6", "name": "Kimi K2.6（即将退役）", "provider": "moonshot", "free": false, "requiresKey": true,
     "defaultModel": "kimi-k2.6",
     "signupUrl": "https://platform.moonshot.cn/", "apiStyle": "openai",
     "endpoint": "https://api.moonshot.cn/v1/chat/completions", "contextLimit": 262144,
-    "description": "Kimi 通用模型，256K 长上下文，支持视觉与文本输入（约 $0.95/$4 每百万 token）。",
+    "description": "Kimi 通用模型，256K 长上下文，支持视觉与文本输入（约 $0.95/$4 每百万 token）。K2 系列即将退役，请尽快改用 kimi-k3.1-pro。",
     "note": "需充值后使用。注意：K2 系列自 2026-10-31 起对新注册用户关闭，计划 2026-12-31 前全部退役；存量用户不受影响，但需预留迁移",
     "tags": ["value"]
+  },
+  {
+    "id": "kimi-k3.1-pro", "name": "Kimi K3.1 Pro", "provider": "moonshot", "free": false, "requiresKey": true,
+    "defaultModel": "kimi-k3.1-pro",
+    "signupUrl": "https://platform.moonshot.cn/", "apiStyle": "openai",
+    "endpoint": "https://api.moonshot.cn/v1/chat/completions", "contextLimit": 1048576,
+    "description": "Kimi 当前最强旗舰（3 万亿级参数），1M 上下文、原生视觉输入，思考常开（reasoning_effort low/high/max）；国际站约 $2/$10 每百万 token，国内站 ¥13/¥68。",
+    "note": "需充值后使用（最低 10 元），新用户 15 元代金券可用；K2 系列退役后的推荐迁移目标",
+    "tags": ["latest"]
   },
   {
     "id": "kimi-k3", "name": "Kimi K3", "provider": "moonshot", "free": false, "requiresKey": true,
@@ -60,6 +78,15 @@
     "endpoint": "https://api.moonshot.cn/v1/chat/completions", "contextLimit": 1048576,
     "description": "Kimi 当前旗舰，1M 超长上下文，最强智能（约 $3/$15 每百万 token）。",
     "note": "需充值后使用，无免费额度",
+    "tags": ["latest"]
+  },
+  {
+    "id": "glm-5.4", "name": "智谱 GLM-5.4", "provider": "zhipu", "free": false, "requiresKey": true,
+    "defaultModel": "glm-5.4",
+    "signupUrl": "https://open.bigmodel.cn/", "apiStyle": "openai",
+    "endpoint": "https://open.bigmodel.cn/api/paas/v4/chat/completions", "contextLimit": 1000000,
+    "description": "智谱新一代旗舰（Loop Transformer，智能水平比肩 2-3T 级模型），1M 上下文、最大输出 128K，原生图像/视频/文件多模态输入（官方 ¥8/¥28 每百万 token，缓存命中 ¥2）。",
+    "note": "思考常开（thinking.clear_thinking 默认 false）；GLM-5.3 上一代旗舰仍可用",
     "tags": ["latest"]
   },
   {
