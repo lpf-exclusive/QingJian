@@ -1,13 +1,12 @@
-/* 轻笺官网 交互脚本 —— 零后端、纯静态 */
+/* 轻笺官网 交互脚本 */
 (function () {
   'use strict';
 
   var REPO = 'lpf-exclusive/QingJian';
   var API = 'https://api.github.com/repos/' + REPO + '/releases/latest';
-  // 版本号与下载直链一律在运行时取自 GitHub Releases，本文件不写死任何版本。
-  // 不读 releases/latest/download/latest.json 直链：它走 objects CDN，实测有
-  // 504 / 502 抖动且拿不到稳定 CORS 头；api.github.com 明确 ACAO:*，且返回
-  // 同一份发布事实（tag_name + assets.browser_download_url）。
+  // 版本号与下载直链一律在运行时获取，本文件不写死任何版本。
+  // 经实测，本方式取发布信息更稳定；拉取失败时保留占位，
+  // 绝不回退到旧版本号或旧安装包。
   // 拉取失败时保留 HTML 里的「最新版」占位与 releases/latest 页面链接，
   // 绝不回退到写死的旧版本号或旧安装包。
 
@@ -73,7 +72,7 @@
     return null;
   }
 
-  // 体积同样取自 Release 资产（GitHub API 的 assets[].size），不写死 MB 数字
+  // 体积取自发布资产，不写死 MB 数字
   function assetSizeMB(assets, re) {
     if (!assets) return null;
     for (var i = 0; i < assets.length; i++) {
