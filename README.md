@@ -28,37 +28,7 @@
 - 字体、字号、自动换行、缩进等偏好设置
 - Markdown 写作：分屏预览 / 仅预览 / 脑图模式；大纲导航按标题生成并跳转
 - 专注模式（Zen，Esc 退出）、字数统计与写作目标、命令面板快捷命令
-- 数学公式渲染：行内 `$...# 轻笺 (QingJian)
-
-一款本地优先的轻量级跨平台文本/代码编辑器，追求「秒开、不臃肿、可离线使用」。
-
-🌐 官方主页：[https://lpf-exclusive.github.io/QingJian/](https://lpf-exclusive.github.io/QingJian/)
-
----
-
-## 简介
-
-轻笺是一款面向开发者和日常文本处理用户的轻量编辑器，数据存本地、零后端、无需登录。当前版本已实现多标签编辑、语法高亮、Markdown 分屏预览与导出（HTML / PDF / Word）、AI 助手、侧边待办面板、数学公式、电子表格、VCS 浏览、思维导图、本地加密文件与签名自动更新等能力。
-
-- **安装包体积**：Windows 安装版与 Linux deb 均为数 MB 量级，精确体积以 [最新 Release](https://github.com/lpf-exclusive/QingJian/releases/latest) 的资产为准
-- **运行平台**：Windows（nsis 安装版）与 Linux（deb，需系统 WebKit2GTK 4.1）
-- **当前版本**：![当前版本](https://img.shields.io/github/v/release/lpf-exclusive/QingJian?label=version&color=018B8D)（徽章实时读取 GitHub Releases，无需手工维护；Windows / Linux 双平台已发布）
-
----
-
-## 功能特性
-
-### 编辑器核心
-- 多标签页编辑，支持拖拽排序
-- 语法高亮、行号、代码折叠、括号匹配
-- 语言高亮：JavaScript/TypeScript、JSON、HTML、CSS、Python、Markdown、SQL、YAML、Shell 等 10 类；其余格式按纯文本打开
-- 大文件分级：>50 MB 关闭语法高亮保证流畅；>150 MB 强制只读兜底；文本读取上限 250 MB、二进制 300 MB
-- 查找/替换（支持正则）、跳转行、全局搜索（在文件中查找）
-- 主题切换：浅色 / 深色 / 跟随系统（首次安装默认浅色；在「设置 → 外观 → 主题」中调整）
-- 字体、字号、自动换行、缩进等偏好设置
-- Markdown 写作：分屏预览 / 仅预览 / 脑图模式；大纲导航按标题生成并跳转
-- 专注模式（Zen，Esc 退出）、字数统计与写作目标、命令面板快捷命令
-、块级 `$...$`，Markdown 预览与 AI 对话均支持
+- 数学公式渲染：行内 `$...$`、块级 `$...$`，Markdown 预览与 AI 对话均支持
 
 ### 文件与会话
 - 本地文件打开 / 保存 / 另存为 / 拖拽打开
