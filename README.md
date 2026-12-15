@@ -72,6 +72,8 @@
 
 ## 安装与使用
 
+> GitHub 访问受限时，可使用 [Gitee 备用下载源](https://gitee.com/lpf-exclusive/QingJian/releases) 获取同一版本的安装包。
+
 ### Windows 安装版（推荐）
 
 前往 [最新 Release](https://github.com/lpf-exclusive/QingJian/releases/latest) 下载 Windows 安装版（`QingJian_*_x64-setup.exe`），双击运行，按向导完成安装即可。
