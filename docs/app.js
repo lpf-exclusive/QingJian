@@ -72,6 +72,15 @@
     return null;
   }
 
+  // 从发布资产取真实文件名（用于拼 Gitee 免版本号直链），不写死版本
+  function assetName(assets, re) {
+    if (!assets) return null;
+    for (var i = 0; i < assets.length; i++) {
+      if (re.test(assets[i].name)) return assets[i].name;
+    }
+    return null;
+  }
+
   // 体积取自发布资产，不写死 MB 数字
   function assetSizeMB(assets, re) {
     if (!assets) return null;
@@ -98,17 +107,27 @@
       .then(function (data) {
         var tag = data.tag_name || '';
         if (tag) setVersion(/^v/i.test(tag) ? tag : 'v' + tag);
-        var setup = assetUrl(data.assets, /QingJian_.*_x64-setup\.(exe)$/i);
+        var GITEE_LATEST = 'https://gitee.com/lpf-exclusive/QingJian/releases/download/latest/';
+        var setupRe = /QingJian_.*_x64-setup\.(exe)$/i;
+        var debRe = /QingJian_.*_amd64\.(deb)$/i;
+        var setup = assetUrl(data.assets, setupRe);
         if (setup) {
           var hs = document.getElementById('heroDownload');
           var ds = document.getElementById('dlSetup');
           if (hs) hs.href = setup;
           if (ds) ds.href = setup;
+          // Gitee 备用直链：文件名取自 GitHub 实时资产名，latest 段跟随 Gitee 最新 Release
+          var gs = document.getElementById('dlSetupGitee');
+          var setupName = assetName(data.assets, setupRe);
+          if (gs && setupName) gs.href = GITEE_LATEST + setupName;
         }
-        var deb = assetUrl(data.assets, /QingJian_.*_amd64\.(deb)$/i);
+        var deb = assetUrl(data.assets, debRe);
         if (deb) {
           var dl = document.getElementById('dlLinux');
           if (dl) dl.href = deb;
+          var gd = document.getElementById('dlLinuxGitee');
+          var debName = assetName(data.assets, debRe);
+          if (gd && debName) gd.href = GITEE_LATEST + debName;
         }
         setSize('heroWinSize', assetSizeMB(data.assets, /QingJian_.*_x64-setup[.]exe$/i));
         setSize('heroDebSize', assetSizeMB(data.assets, /QingJian_.*_amd64[.]deb$/i));
