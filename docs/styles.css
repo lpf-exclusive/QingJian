@@ -238,8 +238,14 @@ a:hover { text-decoration: underline; }
 .dl-card p { color: var(--ink-soft); font-size: 14.5px; min-height: 64px; }
 .dl-card code { background: var(--brand-soft); color: var(--brand); padding: 1px 6px; border-radius: 6px; font-size: 13px; }
 .dl-note { text-align: center; color: var(--ink-soft); font-size: 14px; margin-top: 28px; }
-.dl-backup { display: inline-block; margin-top: 12px; color: var(--ink-soft); font-size: 13px; text-decoration: underline; text-underline-offset: 3px; }
-.dl-backup:hover { color: var(--brand); }
+.btn-backup {
+  margin-top: 10px;
+  background: var(--bg-alt);
+  color: var(--brand);
+  border-color: var(--brand);
+  font-size: 14px;
+}
+.btn-backup:hover { background: var(--brand-soft); }
 
 /* ===== 反馈 ===== */
 .section-feedback { background: var(--brand); color: #fff; max-width: none; }
